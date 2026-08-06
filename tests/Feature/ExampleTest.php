@@ -1,7 +1,13 @@
 <?php
 
-it('returns a successful response', function () {
+it('redirects the root to the dashboard', function () {
     $response = $this->get('/');
 
-    $response->assertStatus(200);
+    $response->assertRedirect(route('dashboard'));
+});
+
+it('redirects unauthenticated users from the dashboard to login', function () {
+    $response = $this->get('/dashboard');
+
+    $response->assertRedirect(route('login'));
 });
