@@ -17,7 +17,7 @@ Route::get('/', function () {
 });
 
 // Todas las rutas protegidas por autenticación
-Route::middleware(['auth', 'verified'])->group(function () {
+Route::middleware(['auth'])->group(function () {
 
     // Dashboard -> listado de tareas
     Route::get('/dashboard', [TareaController::class, 'index'])
