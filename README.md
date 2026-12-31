@@ -1,3 +1,30 @@
+# Gestor de tareas con Laravel
+
+Proyecto colaborativo para organizar tareas mediante etiquetas y recuperar elementos eliminados. Esta versión conserva el historial de desarrollo del equipo. Para ver las capturas y la presentación del portafolio, consulta [Task Manager](https://github.com/garridomelissa556-del/task-manager-laravel).
+
+## Recorrido de la aplicación
+
+1. Inicia sesión y abre el panel de tareas.
+2. Crea una etiqueta, registra una tarea y edítala para cambiar sus datos.
+3. Mueve una tarea de prueba a la papelera y comprueba que puedes restaurarla.
+
+## Dónde empezar a leer el código
+
+- [Rutas web](routes/web.php) define los accesos al panel, las tareas, las etiquetas y la papelera.
+- [Controladores](app/Http/Controllers) contiene la lógica de las solicitudes.
+- [Vistas Blade](resources/views) contiene la interfaz de los formularios y las pantallas.
+- [Pruebas](tests) reúne los casos de prueba del proyecto.
+
+## Desarrollo local
+
+Instala PHP, Composer y Node.js en versiones compatibles con [composer.json](composer.json) y [package.json](package.json). Desde la raíz del proyecto, instala las dependencias con `composer install` y `npm ci`. Crea un archivo local `.env` a partir de `.env.example`, configura una base de datos de desarrollo vacía y ejecuta `php artisan key:generate` y `php artisan migrate`.
+
+Ejecuta `php artisan serve` en una terminal y `npm run dev` en otra. Para ejecutar las pruebas en un entorno de pruebas separado, usa `php artisan test`.
+
+---
+
+## Documentación del framework
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
